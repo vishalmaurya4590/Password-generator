@@ -1,0 +1,5 @@
+(#) target :-
+
+-> Use target when you want to know:
+    Which HTML element triggered the event
+    or when you want to access properties of that element.

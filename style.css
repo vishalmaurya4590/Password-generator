@@ -1,0 +1,132 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    background-color: green;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+.container [titleHeading]{
+    padding: 15px;
+}
+
+.container .main-contant{
+    background-color: greenyellow;
+    width: 310px;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+}
+
+
+.container .main-contant [titleHeading]{
+    text-align: center;
+}
+
+
+
+.container [passwordReadArea]{
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    padding: 20px 0px;
+}
+
+.container [passwordReadArea] .copy-contant img{
+    height: 10px;
+    width: 10px;
+}
+
+.container [passwordReadArea] .input-feild{
+    height: 30px;
+    width: 250px;
+    border-radius: 10px;
+    text-align: right;
+    font-size: medium;
+}
+
+.container [passwordReadArea] .copy-contant{
+    height: 32px;
+    width: 35px;
+    border-radius: 10px;
+}
+
+.container [passwordLength]{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 75px;
+}
+
+
+.password-length-value{
+    font-size: x-large;
+    font-weight: bold;
+}
+
+
+.container [passwordStrengthSlider]{
+    padding: 20px 0px;
+    display: flex;
+    justify-content: center;
+}
+
+
+.container [passwordStrengthSlider] .slider-input{
+    width: 300px;
+}
+
+
+/* .container [passwordChoice]{
+    
+} */
+
+
+.container [passwordChoice] [check-box]{
+    display: flex;
+    gap: 10px;
+    margin: 10px;
+}
+
+.container [strengthTextAndIcon]{
+    display: flex;
+    justify-content: center;
+    gap: 180px;
+    padding: 20px 0px;    
+}
+
+
+.container [strengthTextAndIcon] #strength-color{
+    height: 20px;
+    width: 20px;
+    border-radius: 100%;
+}
+
+.container [generateButton]{
+    display: flex;
+    justify-content: center;
+}
+
+
+.container [generateButton] .generate-button{
+    height: 35px;
+    width: 135px;
+    border-radius: 25%;
+}
+
+
+.weakPassword{
+    background-color: red;
+}
+
+.strongPassword{
+    background-color: green;
+}

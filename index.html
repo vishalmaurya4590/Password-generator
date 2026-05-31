@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Heading -->
+        <div titleHeading><h1 class="title-heading">Password Generator</h1></div>
+
+        <div class="main-contant">
+
+            <!-- Read area -->
+            <div passwordReadArea>
+                <input class="input-feild" value="" type="text" readonly>
+                <button class="copy-contant"><img copyIcon src="./assests/copy.png" alt=""copy-icon></button>
+            </div>
+
+            <!-- Password Length -->
+            <div passwordLength>
+                <div class="password-length-heading"><h2>Password Length</h2></div>
+                <div class="password-length-value" >10</div>
+            </div>
+
+            <!-- Password Strength Slider-->
+            <div passwordStrengthSlider>
+                <input class="slider-input" type="range" min="0" max="20"  value="10" step="1">
+            </div>
+
+
+            <!-- Password character choice -->
+            <div passwordChoice>
+
+                <!-- number check box area -->
+                <div number-check-box check-box>
+                    <input number-check type="checkbox">
+                    <p class="number-choice">Number</p>
+                </div>
+
+                <!-- special character check box area -->
+                <div special-character-box check-box>
+                    <input special-character type="checkbox">
+                <p class="special-character">Specail Character</p>
+                </div>
+
+                <!-- small alphabate check box area -->
+                <div small-alphabate-box check-box>
+                    <input small-alphabate  type="checkbox">
+                    <p class="small-alphabate">Samll Alphabate</p>
+                </div>
+
+                <!-- capital alphabhate check box area -->
+                <div capital-alphabhate-box check-box>
+                    <input capital-alphabhate type="checkbox">
+                    <p class="capital-alphabhate">Capital Alphabate</p>
+                </div>
+            </div>
+
+            
+
+            <!-- Strength color -->
+            <div strengthTextAndIcon>
+                <div class="strength-text"><h2>Strength</h3></div>
+                <div id="strength-color"  class="weakPassword"></div>
+            </div>
+            
+
+            <!-- Generate button -->
+            <div generateButton >
+                <button class="generate-button">
+                    <h3 id="generate-button-text">Generate</h3>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+    
+</body>
+</html>
